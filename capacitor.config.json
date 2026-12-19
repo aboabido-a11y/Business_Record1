@@ -1,0 +1,11 @@
+{
+  "appId": "com.sijilamal.app",
+  "appName": "سجل أعمال",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "backgroundColor": "#0A3B2C" },
+  "plugins": {
+    "LocalNotifications": { "smallIcon": "ic_stat_notify", "iconColor": "#0F4D3A" },
+    "StatusBar": { "style": "DARK", "backgroundColor": "#0F4D3A" }
+  }
+}
